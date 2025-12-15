@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url("background.png") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input, button {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    background: #e11d48;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #be123c;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #fff;
+    padding: 10px;
+    text-align: center;
+}
